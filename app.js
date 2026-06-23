@@ -22,10 +22,12 @@ gridSizeButton.addEventListener('click', () => {
 });
 
 function makeGridElements (gridSize) {
+    let newGridElementSize = calculateGridElementSize(gridSize);
     for (let i=0; i < gridSize**2; i++ ) {
         const div = document.createElement("div");
         div.classList.add("grid-element");
         div.style.opacity = 1;
+        div.style.width = div.style.height = newGridElementSize + "px";
         container.appendChild(div);
     };
 };
@@ -35,7 +37,7 @@ function deleteGridElements(element){
 };
 
 function calculateGridElementSize(gridSize) {
-    return (640 / (gridSize)) - 2;
+    return 640 / gridSize;
 };
 
 makeGridElements(gridSize);

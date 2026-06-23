@@ -33,9 +33,8 @@ h1 {
 #container div {
     background-color: rgb(189, 3, 3);
     display: flex;
-    width: 38px;
-    height: 38px;
     border-width: 1px;
+    box-sizing: border-box;
     border-style: solid;
     border-color: aqua;
 }
