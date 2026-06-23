@@ -1,7 +1,7 @@
 const container = document.querySelector("#container");
 const gridSizeButton = document.querySelector("#grid-size");
 
-let gridSize = 0;
+let gridSize = 256;
 
 container.addEventListener('mouseover', (event) => {
     let target = event.target;
@@ -15,6 +15,8 @@ gridSizeButton.addEventListener('click', () => {
     do {
         gridSize = parseInt(prompt("Enter a new size for the grid:"));
     } while (gridSize <= 0 || gridSize > 100 || isNaN(gridSize));
+    deleteGridElements(container);
+    makeGridElements(gridSize*gridSize);
     console.log(gridSize);
 });
 
@@ -27,4 +29,8 @@ function makeGridElements (gridSize) {
     };
 };
 
-makeGridElements(16*16);
+function deleteGridElements(element){
+    element.innerHTML = "";
+};
+
+makeGridElements(gridSize);
