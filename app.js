@@ -37,7 +37,7 @@ function deleteGridElements(element){
 };
 
 function calculateGridElementSize(gridSize) {
-    return 640 / gridSize;
+    return 1080 / gridSize;
 };
 
 makeGridElements(gridSize);

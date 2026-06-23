@@ -17,12 +17,28 @@ body {
 h1 {
     text-align: center;
     margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    color: antiquewhite;
+}
+
+#grid-size {
+    font-size: 16px;
+    font-weight: 100;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: rgb(104, 95, 95);
+    padding: 3px;
+}
+
+button:active {
+    transform: scale(0.95);
 }
 
 #container {
     background-color: black;
-    width: 640px;
-    height: 640px;
+    width: 1080px;
+    height: 1080px;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -31,10 +47,10 @@ h1 {
 }
 
 #container div {
-    background-color: rgb(189, 3, 3);
+    background-color: rgb(226, 226, 226);
     display: flex;
     border-width: 1px;
     box-sizing: border-box;
     border-style: solid;
-    border-color: aqua;
+    border-color: rgb(161, 160, 160);
 }
