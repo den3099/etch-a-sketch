@@ -5,6 +5,7 @@ let gridSize = 16;
 
 container.addEventListener('mouseover', (event) => {
     let target = event.target;
+    target.style.backgroundColor = `rgb(${getRandomNumber()}, ${getRandomNumber()}, ${getRandomNumber()})`;
 
     if (target.style.opacity > 0) {
         target.style.opacity = parseFloat(target.style.opacity) - 0.1;
@@ -39,6 +40,10 @@ function deleteGridElements(element){
 function calculateGridElementSize(gridSize) {
     return 1080 / gridSize;
 };
+
+function getRandomNumber() {
+  return Math.random() * 255;
+}
 
 makeGridElements(gridSize);
 console.log(calculateGridElementSize(gridSize));

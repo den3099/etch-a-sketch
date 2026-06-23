@@ -29,6 +29,7 @@ h1 {
     border-style: solid;
     border-color: rgb(104, 95, 95);
     padding: 3px;
+    margin-bottom: 20px;
 }
 
 button:active {
